@@ -424,7 +424,7 @@ export default function App() {
               Taste the
             </h1>
             <h1 className="font-['Cinzel_Decorative'] text-transparent text-4xl sm:text-6xl lg:text-7xl leading-[1.1] mb-8"
-              style={{ WebkitTextStroke: "1px #c9a227", textShadow: "0 0 60px rgba(201,162,39,0.25)" }}>
+              style={{ WebkitTextStroke: "0px #c9a227", textShadow: "0 0 60px rgba(201,162,39,0.25)" }}>
               Royalty of Turkey
             </h1>
             <GoldDivider />
